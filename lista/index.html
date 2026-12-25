@@ -69,13 +69,13 @@ details p{color:var(--sub);font-size:15px;padding-bottom:12px}
 .pronto .sub{margin-bottom:22px}
 .pronto .bt{margin-top:12px}
 @media(prefers-reduced-motion:no-preference){.pronto svg{animation:sobe .5s cubic-bezier(.2,1.3,.4,1)}@keyframes sobe{from{transform:scale(.7);opacity:0}}}
-footer{margin-top:36px;font-size:14px;color:var(--sub)}
+footer{margin-top:36px}
 @media(min-width:900px){
  main{max-width:1000px;display:grid;grid-template-columns:1fr 440px;gap:0 72px;align-items:start;padding-top:32px}
  .topo{grid-column:1/-1;justify-self:start;margin-bottom:20px}
  .abre{grid-column:1}.entra{grid-column:2;grid-row:2/span 4}.entra form{margin-top:0}
  h1{font-size:46px}.pecas img{width:150px;height:150px}
- section{grid-column:1}footer{grid-column:1/-1}
+ section,footer{grid-column:1}
 }
 </style>
 </head>
@@ -147,7 +147,7 @@ footer{margin-top:36px;font-size:14px;color:var(--sub)}
   <details><summary>Tenho menos de 18 anos. Posso entrar?</summary><p>Pode, a partir dos 13. Mostre esta página para o seu responsável antes de se inscrever.</p></details>
   <details id="privacidade"><summary>O que vocês fazem com meus dados?</summary><p>Guardamos seu nome, seu e-mail, o que você quer usar e de onde veio o clique. Serve só para avisar do lançamento e entregar o que você ganhou. Não vendemos nem passamos para outras empresas usarem. Um código do seu endereço de internet fica guardado por poucos dias, só para barrar robôs. Para sair da lista e apagar tudo, mande um direct para <a href="https://www.instagram.com/questaoilustrada/">@questaoilustrada</a>.</p></details>
 </section>
-<footer>Questão Ilustrada · Matemática e física resolvidas no desenho</footer>
+<footer><a class="bt b2" href="/">Teste grátis, cursos e redes</a></footer>
 </main>
 
 <script src="config.js"></script>
@@ -180,9 +180,9 @@ function mostra(r){
   else{
     var num=n.toLocaleString('pt-BR');
     t.textContent='Você é o número '+num+' da lista';
-    if(n<=100)x.textContent='A insígnia Pioneiro Ouro é sua. Quando o app lançar, crie a conta com este mesmo e-mail para receber.';
-    else if(n<=2000){x.textContent='A insígnia Pioneiro Prata é sua. Quando o app lançar, crie a conta com este mesmo e-mail para receber.';m.style.setProperty('--m1','#C9D3DB');m.style.setProperty('--m2','#93A1AC')}
-    else{x.textContent='Seus 30 dias grátis estão guardados. Quando o app lançar, crie a conta com este mesmo e-mail para receber.';m.style.display='none'}
+    if(n<=100)x.textContent='A insígnia Pioneiro Ouro é sua. Quando o app lançar, crie a conta com este mesmo e‑mail para receber.';
+    else if(n<=2000){x.textContent='A insígnia Pioneiro Prata é sua. Quando o app lançar, crie a conta com este mesmo e‑mail para receber.';m.style.setProperty('--m1','#C9D3DB');m.style.setProperty('--m2','#93A1AC')}
+    else{x.textContent='Seus 30 dias grátis estão guardados. Quando o app lançar, crie a conta com este mesmo e‑mail para receber.';m.style.display='none'}
   }
   f.hidden=true;$('pronto').hidden=false;$('pronto').focus({preventScroll:true});
   if(innerWidth<900){$('abre').hidden=true;scrollTo(0,0)}
