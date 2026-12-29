@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Lista de espera · Questão Ilustrada</title>
-<meta name="description" content="Entre na lista de espera do app e da plataforma do Questão Ilustrada. As 100 primeiras pessoas ganham a insígnia Pioneiro Ouro.">
-<meta property="og:title" content="Vem aí o app e a plataforma do Questão Ilustrada">
+<meta name="description" content="Entre na lista de espera do app do Questão Ilustrada. As 100 primeiras pessoas ganham a insígnia Pioneiro Ouro.">
+<meta property="og:title" content="Vem aí o app do Questão Ilustrada">
 <meta property="og:description" content="Entre na lista de espera. As 100 primeiras pessoas ganham a insígnia Pioneiro Ouro.">
-<meta property="og:image" content="https://questaoilustrada.com/lista/capa.jpg">
+<meta property="og:image" content="https://questaoilustrada.com/lista/capa-app.jpg">
 <meta property="og:url" content="https://questaoilustrada.com/lista/">
 <link rel="canonical" href="https://questaoilustrada.com/lista/">
 <meta name="theme-color" content="#ffffff">
@@ -28,18 +28,11 @@ p{margin:0}a{color:var(--azulf)}
 :focus-visible{outline:3px solid var(--azulf);outline-offset:3px}
 .topo{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:600 17px Fredoka,sans-serif;min-height:48px}
 .topo img{width:40px;height:40px}
-.pecas{display:flex;gap:6px;margin:10px 0 12px -8px}
-.pecas img{width:112px;height:112px;display:block}
+.pecas{margin:10px 0 12px -8px}
+.pecas img{width:132px;height:132px;display:block}
 .sub{margin-top:10px;color:var(--sub)}
 form{margin-top:20px;display:grid;gap:14px}
-fieldset{border:0;padding:0;margin:0;min-width:0}
-legend,.rot{padding:0;margin-bottom:6px;font-weight:800;font-size:15px}
-.op{display:grid;grid-template-columns:1fr 1.35fr 1.1fr;gap:8px}
-.op label{position:relative;cursor:pointer}
-.op input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
-.op span{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 8px;border:2px solid var(--lin);border-bottom-width:4px;border-radius:16px;font-weight:800;font-size:16px;white-space:nowrap}
-.op input:checked+span{background:var(--ceu);border-color:var(--azulf);color:#124B74}
-.op input:focus-visible+span{outline:3px solid var(--azulf);outline-offset:2px}
+.rot{padding:0;margin-bottom:6px;font-weight:800;font-size:15px}
 .campo{display:block}
 .campo input{display:block;width:100%;height:54px;border:2px solid var(--lin);border-radius:16px;padding:0 16px;font:700 17px Nunito,sans-serif;color:var(--ink);background:#fff}
 .campo input:focus{border-color:var(--azulf);outline:none;box-shadow:0 0 0 3px var(--ceu)}
@@ -58,8 +51,6 @@ section{margin-top:44px}
 .ganha>div{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center}
 .ganha svg,.ganha img{width:64px;height:64px}
 .ganha p{color:var(--sub);font-size:16px;line-height:1.4;margin-top:3px}
-.vem{display:grid;gap:20px;margin-top:16px}
-.vem p{color:var(--sub);font-size:16px;margin-top:3px}
 details{border-top:2px solid #EBEFF2;padding:4px 0}
 details:last-of-type{border-bottom:2px solid #EBEFF2}
 summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:800}
@@ -74,7 +65,7 @@ footer{margin-top:36px}
  main{max-width:1000px;display:grid;grid-template-columns:1fr 440px;gap:0 72px;align-items:start;padding-top:32px}
  .topo{grid-column:1/-1;justify-self:start;margin-bottom:20px}
  .abre{grid-column:1}.entra{grid-column:2;grid-row:2/span 4}.entra form{margin-top:0}
- h1{font-size:46px}.pecas img{width:150px;height:150px}
+ h1{font-size:46px}.pecas img{width:170px;height:170px}
  section,footer{grid-column:1}
 }
 </style>
@@ -84,20 +75,13 @@ footer{margin-top:36px}
 <a class="topo" href="/"><img src="logo.webp" alt="" width="40" height="40">Questão Ilustrada</a>
 
 <div class="abre" id="abre">
-  <div class="pecas"><img src="app.svg" alt="" width="112" height="112"><img src="plataforma.svg" alt="" width="112" height="112"></div>
-  <h1>Vem aí o app e a plataforma do Questão Ilustrada</h1>
+  <div class="pecas"><img src="app.svg" alt="" width="132" height="132"></div>
+  <h1>Vem aí o app do Questão Ilustrada</h1>
   <p class="sub" id="chamada">Entre na lista e saiba antes de todo mundo. As 100 primeiras pessoas ganham a insígnia Pioneiro Ouro.</p>
 </div>
 
 <div class="entra">
 <form id="f" novalidate data-clarity-mask="True">
-  <fieldset><legend>O que você quer usar?</legend>
-    <div class="op">
-      <label><input type="radio" name="quero" value="app"><span>App</span></label>
-      <label><input type="radio" name="quero" value="plataforma"><span>Plataforma</span></label>
-      <label><input type="radio" name="quero" value="ambos" checked><span>Os dois</span></label>
-    </div>
-  </fieldset>
   <label class="campo"><span class="rot">Seu primeiro nome</span><input id="nome" name="nome" autocomplete="given-name" maxlength="60" required></label>
   <label class="campo"><span class="rot">Seu e-mail</span><input id="email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="120" required></label>
   <div class="mel" aria-hidden="true"><label>Site<input id="site" name="site" tabindex="-1" autocomplete="off"></label></div>
@@ -133,11 +117,8 @@ footer{margin-top:36px}
 </section>
 
 <section>
-  <h2>O que está vindo</h2>
-  <div class="vem">
-    <div><h3>App</h3><p>Matemática em forma de jogo, com trilha, ranking e um robô para você vencer.</p></div>
-    <div><h3>Plataforma</h3><p>Seu cronograma, seu foco e suas revisões no mesmo lugar, até o dia da prova.</p></div>
-  </div>
+  <h2>Como vai ser o app</h2>
+  <p class="sub">Matemática em forma de jogo, com trilha, ranking e um robô para você vencer.</p>
 </section>
 
 <section id="dados">
@@ -145,7 +126,7 @@ footer{margin-top:36px}
   <details><summary>Quando lança?</summary><p>Ainda não tem data. Quem está na lista recebe o aviso por e-mail primeiro.</p></details>
   <details><summary>Como recebo a insígnia?</summary><p>Crie sua conta no lançamento com o mesmo e-mail que você colocou aqui. A insígnia e os 30 dias entram nela.</p></details>
   <details><summary>Tenho menos de 18 anos. Posso entrar?</summary><p>Pode, a partir dos 13. Mostre esta página para o seu responsável antes de se inscrever.</p></details>
-  <details id="privacidade"><summary>O que vocês fazem com meus dados?</summary><p>Guardamos seu nome, seu e-mail, o que você quer usar e de onde veio o clique. Serve só para avisar do lançamento e entregar o que você ganhou. Não vendemos nem passamos para outras empresas usarem. Um código do seu endereço de internet fica guardado por poucos dias, só para barrar robôs. Para sair da lista e apagar tudo, mande um direct para <a href="https://www.instagram.com/questaoilustrada/">@questaoilustrada</a>.</p></details>
+  <details id="privacidade"><summary>O que vocês fazem com meus dados?</summary><p>Guardamos seu nome, seu e-mail e de onde veio o clique. Serve só para avisar do lançamento e entregar o que você ganhou. Não vendemos nem passamos para outras empresas usarem. Um código do seu endereço de internet fica guardado por poucos dias, só para barrar robôs. Para sair da lista e apagar tudo, mande um direct para <a href="https://www.instagram.com/questaoilustrada/">@questaoilustrada</a>.</p></details>
 </section>
 <footer><a class="bt b2" href="/">Teste grátis, cursos e redes</a></footer>
 </main>
@@ -155,7 +136,6 @@ footer{margin-top:36px}
 (function(){
 var C=window.QI_LISTA||{},q=new URLSearchParams(location.search),$=function(i){return document.getElementById(i)};
 var f=$('f'),erro=$('erro'),bt=$('enviar'),quero=q.get('quero');
-if(quero==='app'||quero==='plataforma')f.elements.quero.value=quero;
 document.querySelector('a[href="#dados"]').addEventListener('click',function(){$('privacidade').open=true});
 /* de onde veio: link curto + utm, por exemplo "app/direct" */
 var origem=[quero||'lista',q.get('utm_source'),q.get('utm_campaign')].filter(Boolean).join('/').slice(0,60);
@@ -195,7 +175,7 @@ f.addEventListener('submit',function(e){
   if(!$('aceite').checked){falha('Marque a caixinha para entrar na lista.');$('aceite').focus();return}
   if(!C.chave)return falha('A lista abre em instantes. Tente de novo daqui a pouco.');
   bt.disabled=true;bt.textContent='Entrando…';
-  rpc('lista_espera_entrar',{p_nome:nome,p_email:email,p_interesse:f.elements.quero.value,p_aceite:true,p_origem:origem,p_site:$('site').value})
+  rpc('lista_espera_entrar',{p_nome:nome,p_email:email,p_interesse:'app',p_aceite:true,p_origem:origem,p_site:$('site').value})
   .then(function(r){
     if(r.ok){evento('entrou_lista');mostra(r)}
     else if(r.motivo==='limite')falha('Muitas inscrições vieram desta mesma internet hoje. Tente pelos dados do celular ou amanhã.');
@@ -204,7 +184,7 @@ f.addEventListener('submit',function(e){
   .finally(function(){bt.disabled=false;bt.textContent='Entrar na lista'});
 });
 $('mandar').addEventListener('click',function(){
-  var d={text:'O Questão Ilustrada vai lançar um app e uma plataforma. As 100 primeiras pessoas da lista ganham uma insígnia:',url:'https://questaoilustrada.com/lista?utm_source=amigo'};
+  var d={text:'O Questão Ilustrada vai lançar um app. As 100 primeiras pessoas da lista ganham uma insígnia:',url:'https://questaoilustrada.com/lista?utm_source=amigo'};
   if(navigator.share)navigator.share(d).catch(function(){});
   else navigator.clipboard.writeText(d.text+' '+d.url).then(function(){$('copiado').textContent='Link copiado.'},function(){$('copiado').textContent=d.url});
 });

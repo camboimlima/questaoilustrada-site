@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lista de espera · Questão Ilustrada</title>
-<meta name="description" content="Entre na lista de espera do app e da plataforma do Questão Ilustrada.">
+<meta name="description" content="Entre na lista de espera do app do Questão Ilustrada.">
 <meta property="og:title" content="Lista de espera · Questão Ilustrada">
 <meta property="og:description" content="As 100 primeiras pessoas ganham a insígnia Pioneiro Ouro.">
-<meta property="og:image" content="https://questaoilustrada.com/lista/capa.jpg">
+<meta property="og:image" content="https://questaoilustrada.com/lista/capa-app.jpg">
 <link rel="canonical" href="https://questaoilustrada.com/lista/">
 <script>
-/* Endereço curto: leva para a lista com "plataforma" já marcado e guarda de onde a pessoa veio. */
-(function(){var q=new URLSearchParams(location.search);q.set('quero','plataforma');location.replace('/lista/?'+q)})();
+/* Endereço antigo: só leva para a lista do app, para os links já enviados não quebrarem. */
+location.replace('/lista/'+location.search);
 </script>
-<noscript><meta http-equiv="refresh" content="0;url=/lista/?quero=plataforma"></noscript>
+<noscript><meta http-equiv="refresh" content="0;url=/lista/"></noscript>
 </head>
-<body><a href="/lista/?quero=plataforma">Entrar na lista de espera</a></body>
+<body><a href="/lista/">Entrar na lista de espera</a></body>
 </html>
